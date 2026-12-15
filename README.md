@@ -229,10 +229,10 @@ This project demonstrates:
 
 ## 👨‍💻 Author
 
-**Edula Sai Kumar Reddy**
+**mule amrutha**
 
-* 📧 Email: **[edulasaikumarreddy@gmail.com](mailto:edulasaikumarreddy@gmail.com)**
-* 💼 LinkedIn: **[https://www.linkedin.com/in/edula-sai-kumar-reddy-76a386270](https://www.linkedin.com/in/edula-sai-kumar-reddy-76a386270)**
+* 📧 Email: **[amruthasurareddy2004@gmail.com](mailto:edulasaikumarreddy@gmail.com)**
+* 💼 LinkedIn: **[https://www.linkedin.com/in/amrutha-mule-60879a381](https://www.linkedin.com/in/amrutha-mule-60879a381)**
 
 ---
 
